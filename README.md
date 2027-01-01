@@ -127,6 +127,7 @@
  - [Организация сниппетов кода](https://snipit.io/)
  - [Документация](https://kapeli.com/dash)
  - [Notion - заметки](https://www.notion.so/)
+ - [FreeKitHub — 80 бесплатных локальных инструментов для веб-разработчиков (JSON, JWT, Diff, пакетный перевод i18n/SRT, сжатие PDF/изображений) и MCP](https://freekithub.com/ru/text/batch-translator/)
 
 ## Хостинг проектов
 
